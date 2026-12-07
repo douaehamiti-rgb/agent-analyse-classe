@@ -1,0 +1,15 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Éditeur et secrets
+.vscode/
+.env
+
+# Données : on ne versionne QUE les exemples fictifs
+data/*
+!data/resultats_exemple.csv
+!data/bareme_exemple.csv
+!data/exemple_classe.xlsx
