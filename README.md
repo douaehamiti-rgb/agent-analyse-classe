@@ -221,4 +221,4 @@ Aucun service payant, aucune clé d'API, **aucune base de données** (choix voul
 
 
 
-**Licence :** [à choisir, par exemple MIT].
+
