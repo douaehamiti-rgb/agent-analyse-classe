@@ -216,14 +216,9 @@ Aucun service payant, aucune clé d'API, **aucune base de données** (choix voul
 | Du raisonnement en anglais apparaît | Mettre Ollama à jour (`ollama --version`) |
 | Les recommandations disparaissent | Recharger la page (F5) efface la mémoire de session ; modifier un réglage masque aussi le texte (il revient si on remet le réglage) |
 
-## Auteurs, aide d'outils d'IA et licence
 
-| Nom | Rôle |
-|---|---|
-| Douae HAMITI | [Chef de projet, développement, tests, documentation] |
+ Douae HAMITI 
 
-**Aide d'outils d'IA.** L'assistant Claude (version gratuite) a servi d'aide pour écrire et comprendre le
-code pendant la construction du projet. **L'application elle-même n'utilise pas Claude** : elle utilise le
-modèle Qwen 3.5 4B, en local, via Ollama.
+
 
 **Licence :** [à choisir, par exemple MIT].
